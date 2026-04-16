@@ -1,0 +1,88 @@
+**CSS Custom Properties (Design Tokens)**
+```css
+:root {
+  /* Color Scheme */
+  --color-primary: #2E4053; /* Biru tua */
+  --color-secondary: #455A64; /* Biru muda */
+  --color-background: #F7F7F7; /* Neutral slate */
+  --color-text: #333333; /* Warna teks */
+  --color-accent: #3498DB; /* Biru cerah */
+
+  /* Typography */
+  --font-family: 'Inter', sans-serif;
+  --font-size-h1: 48px;
+  --font-size-h2: 24px;
+  --font-size-body: 16px;
+  --line-height: 1.5;
+
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 40px;
+
+  /* Border Radius */
+  --border-radius: 12px;
+
+  /* Shadow */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.3);
+
+  /* Glassmorphism */
+  --glassmorphism-background: rgba(255, 255, 255, 0.2);
+  --glassmorphism-backdrop-filter: blur(10px);
+}
+```
+
+**Tailwind Config**
+```javascript
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        primary: 'var(--color-primary)',
+        secondary: 'var(--color-secondary)',
+        background: 'var(--color-background)',
+        text: 'var(--color-text)',
+        accent: 'var(--color-accent)',
+      },
+      fontFamily: {
+        inter: 'var(--font-family)',
+      },
+      fontSize: {
+        h1: 'var(--font-size-h1)',
+        h2: 'var(--font-size-h2)',
+        body: 'var(--font-size-body)',
+      },
+      lineHeight: {
+        default: 'var(--line-height)',
+      },
+      spacing: {
+        xs: 'var(--spacing-xs)',
+        sm: 'var(--spacing-sm)',
+        md: 'var(--spacing-md)',
+        lg: 'var(--spacing-lg)',
+        xl: 'var(--spacing-xl)',
+      },
+      borderRadius: {
+        default: 'var(--border-radius)',
+      },
+      boxShadow: {
+        sm: 'var(--shadow-sm)',
+        md: 'var(--shadow-md)',
+        lg: 'var(--shadow-lg)',
+      },
+      backdropFilter: {
+        glassmorphism: 'var(--glassmorphism-backdrop-filter)',
+      },
+    },
+  },
+  variants: {
+    glassmorphism: ['responsive'],
+  },
+  plugins: [],
+}
+```
+Dengan design tokens ini, Anda dapat membuat landing page AI startup dengan tampilan modern minimalist yang memiliki warna biru sebagai aksen. Layout hero section dengan call-to-action dapat dibuat dengan menggunakan utility classes Tailwind.
